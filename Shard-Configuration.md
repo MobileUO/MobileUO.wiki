@@ -14,6 +14,6 @@ The four fields, Name, UO Server Address, File Download Server Address, and Clie
 
 **UO Server Address** field needs to be filled with the exact server address for the specific shard you want to play on with this configuration. Usually UO shard websites have a section on “How to Connect” to their servers and the server address will be listed there. As an example, here’s UO Renaissance’s How to Connect page: [http://www.uorenaissance.com/connecting](http://www.uorenaissance.com/connecting)
 
-**File Download Server Address** is the IP address of the PC or Mac on which you will need to set up the web server and the UO files for the shard you want to play on. More on this in a second.
+**File Download Server Address** is the IP address of the PC or Mac on which you will need to set up the web server and the UO files for the shard you want to play on. Instructions for this step can be found here: [UO File Server Setup Instructions](https://github.com/VoxelBoy/MobileUO/wiki/UO-File-Server-Setup-Instructions)
 
 **Client Version** is the version number of the client.exe that is used to connect to your shard on PC. This is necessary for enabling/disabling features appropriate to each of the different versions of UO. On Windows, you can find this out by right-clicking on the client.exe, going to Properties, then to the Details tab, and looking for a Product Version entry. Or you could ask on the community forums or chat servers of the shard you want to play on.
