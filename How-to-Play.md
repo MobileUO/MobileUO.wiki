@@ -4,7 +4,7 @@ The steps for **installing **the app differ between iOS and Android due to the w
 
 One important detail is that the MobileUO app does not distribute **any** UO client files as that could lead to legal issues. Therefore, you need a **PC or Mac** to download the specific files for the shard you want to play on and transfer them to the client on your mobile device. The MobileUO app has the functionality to download the files from a webserver and below you will find the steps for setting up a simple web server on your PC or Mac to transfer the files.
 
-**Installation Instructions for Android**
+[Installation Instructions for Android]()
 
 People with Android devices are in luck because it’s relatively easy to distribute and install Android applications (APK files) outside of the Android App Stores.
 
@@ -18,7 +18,7 @@ At this point, you might get an alert popup on your mobile device telling you th
 
 [https://www.makeuseof.com/tag/how-to-manually-install-side-load-apps-on-your-android-device/](https://www.makeuseof.com/tag/how-to-manually-install-side-load-apps-on-your-android-device/)
 
-**Installation Instructions for iOS**
+[Installation Instructions for iOS]()
 
 Currently, the only way to install the MobileUO app on your iOS device is to build it from the source code. The good news is that all the tools you’ll need are available for free. The bad news is you’ll need a Mac (or to somehow run Mac OS on your PC) because the build steps require XCode, which is only available on Mac OS. If you’re bold enough to try this, I’m happy to try and guide you through the steps.
 
@@ -52,7 +52,7 @@ Currently, the only way to install the MobileUO app on your iOS device is to bui
 
 * Finally, use the **Product -> Run** menu item or **Cmd+R** shortcut to start building the project and installing it on your iOS Device.
 
-**Configuration Instructions**
+[Configuration Instructions]()
 
 After the app is installed and  launched, you will be at this screen:
 
@@ -74,7 +74,7 @@ The four fields, Name, UO Server Address, File Download Server Address, and Clie
 
 **Client Version** is the version number of the client.exe that is used to connect to your shard on PC. This is necessary for enabling/disabling features appropriate to each of the different versions of UO. On Windows, you can find this out by right-clicking on the client.exe, going to Properties, then to the Details tab, and looking for a Product Version entry. Or you could ask on the community forums or chat servers of the shard you want to play on.
 
-**Setting up the web server**
+[Setting up the web server]()
 
 As mentioned before, the MobileUO application does not distribute UO game files. Therefore, you need to have the game files for your shard on your PC or Mac and set up a simple web server to transfer the files to your mobile device.
 
