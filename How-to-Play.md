@@ -10,4 +10,4 @@ One important detail is that the MobileUO app does not distribute **any** UO cli
 
 [Shard Configuration Instructions](https://github.com/VoxelBoy/MobileUO/wiki/Shard-Configuration)
 
-[Setting up the web server]()
+[UO File Server Setup Instructions](https://github.com/VoxelBoy/MobileUO/wiki/UO-File-Server-Setup-Instructions)
