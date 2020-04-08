@@ -1,4 +1,4 @@
-Ok, so you want UO on your mobile device and you want it NOW! Currently, the app is **not **available on the iOS App Store or Google Play. I am looking into publishing the app on these stores although I’m not sure if it will be allowed. Regardless, you can still install the app on your mobile device with the following steps.
+Ok, so you want UO on your mobile device and you want it NOW! Currently, the app is **not** available on the iOS App Store or Google Play. I am looking into publishing the app on these stores although I’m not sure if it will be allowed. Regardless, you can still install the app on your mobile device with the following steps.
 
 The steps for **installing **the app differ between iOS and Android due to the way 3rd party app installation works on these platforms. Once you’ve installed the app, however, the remaining **configuration** steps are the same. So that’s how we will divide up these steps, **installation** and **configuration**.
 
