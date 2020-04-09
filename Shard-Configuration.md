@@ -1,14 +1,15 @@
 After the app is installed and  launched, you will be at this screen:
 
-![](https://cdn-images-1.medium.com/max/2000/1*UIrgAuM42VJDSnc4ws1j8g.png)
+![](https://raw.githubusercontent.com/VoxelBoy/MobileUO/master/docs/images/firstScreen.png)
 
 Click the button that says “**New Configuration**”. The app has the functionality for you to set up multiple configurations, one for each of the Ultima Online shards you play on. You will come to this screen:
 
-![](https://cdn-images-1.medium.com/max/2000/1*SVShNd-djhnot132LjMTVg.png)
+![](https://raw.githubusercontent.com/VoxelBoy/MobileUO/master/docs/images/newConfigurationScreen.png)
 
 The four fields, Name, UO Server Address, File Download Server Address, and Client Version, all have to be filled to correctly configure MobileUO for the shard you want to play on. I will use example data for the UO Renaissance shard. Take a look at this filled out configuration and afterwards I will explain how to fill each field for any shard out there:
 
-![](https://cdn-images-1.medium.com/max/2000/1*NcSCR_ZVi5v5pn9CUpekHA.png)
+![](https://raw.githubusercontent.com/VoxelBoy/MobileUO/master/docs/images/filledConfiguration.png)
+
 
 **Name** field can be filled with whatever text you want; the name of the shard you want to play on would be a good example.
 
