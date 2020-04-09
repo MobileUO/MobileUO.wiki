@@ -10,9 +10,9 @@ Currently, the only way to install the MobileUO app on your iOS device is to bui
 
 * Meanwhile, clone the Github repository for **MobileUO** (or download as zip) from [https://github.com/voxelboy/mobileuo](https://github.com/voxelboy/mobileuo)
 
-* Once Unity is installed, from Unity Hub, open the MobileUO folder as a project.
+* Once Unity is installed, from Unity Hub, open the MobileUO folder as a project. It might take a minute or two until the full Unity window appears, since it's the first time you're opening this project.
 
-* Go to **File menu**, then **Build Settings**. Switch to the **iOS platform** and click **Build**. This step can take a while (10–20 minutes). In the meanwhile, you could start the **installing XCode** from the Mac App store because we’ll be using it next.
+* Go to **File menu**, then **Build Settings**. Select the **iOS platform** and click the **Switch Platform** button. It might take a minute for this process to finish. Afterwards, click the **Build** button that has appeared in place of the **Switch Platform** button. This step can take a while (10–20 minutes). In the meanwhile, you could start the **installing XCode** from the Mac App store because we’ll be using it next.
 
 * Once the build is done, Unity should have opened Finder to the XCode project folder that was built. If your XCode installation is complete, open the build folder and the **Unity-iPhone.xcodeproj** file inside it. This should launch XCode.
 
