@@ -4,7 +4,7 @@ Currently, the only way to install the MobileUO app on your iOS device is to bui
 
 * Once downloaded and installed, launch Unity Hub and go to the **Installs tab** on the left
 
-* Click the **Add button** on the top right and select the **latest 2019.3 version** (it is 2019.3.8f1 as of April 07, 2020) and click Next.
+* Click the **Add button** on the top right and select the **latest 2019.3 version** (it is 2019.3.9f1 as of April 08, 2020) and click Next.
 
 * At this step, you need to select which modules should be installed with this Unity version. You will need the **iOS Build Support module** so go ahead and select that and then click Next. The download and installation should begin right away.
 
