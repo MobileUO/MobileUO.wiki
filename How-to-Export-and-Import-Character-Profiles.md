@@ -11,7 +11,7 @@ Exporting character profiles lets you backup and restore your UI, including macr
 
 The structure of the .zip file will look like this:
 
-* Root
+* .zip Root
   * Client/
     * This folder has user markers, journal logs, map icons, etc.
   * Data/
