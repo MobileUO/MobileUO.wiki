@@ -1,8 +1,25 @@
 When you are re-installing MobileUO or moving to a new device, you can export your characters' profiles into a .zip file and re-import them again later with the same .zip file. You can only export your character profiles one shard at a time, so be sure to back up each one individually that you want to keep.
 
+Exporting character profiles lets you backup and restore your UI, including macros and in-game settings.
+
 ## Exporting Character Profiles
 
-TBD
+1. To export a character profile, click "Edit" next to the shard you wish to export for
+2. In the bottom left corner, click "Export Character Profiles"
+3. You will then be prompted where to save your .zip file that has all character profiles for this shard. By default, the file will be named with the current date and time and shard name (e.g. "2026-11-04-16-55-19-Memento.zip"), but feel free to name the .zip file anything you wish. Click save to save the .zip file on to your device.
+4. Your character profiles are now saved in the zip! Save this zip file for later when you need to restore your character profiles.
+
+The structure of the .zip file will look like this:
+
+* Root
+** Client/
+*** This folder has user markers, journal logs, map icons, etc.
+** Data/
+*** xml files used by the assistant
+** Profiles/
+*** Has your character profile settings, formatted like Profiles/{account name}/{shard name}/{character name}/
+** assistant.xml
+*** assistant settings
 
 ## Importing Character Profiles
 
