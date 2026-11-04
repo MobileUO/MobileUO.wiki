@@ -12,14 +12,14 @@ Exporting character profiles lets you backup and restore your UI, including macr
 The structure of the .zip file will look like this:
 
 * Root
-** Client/
-*** This folder has user markers, journal logs, map icons, etc.
-** Data/
-*** xml files used by the assistant
-** Profiles/
-*** Has your character profile settings, formatted like Profiles/{account name}/{shard name}/{character name}/
-** assistant.xml
-*** assistant settings
+  * Client/
+    * This folder has user markers, journal logs, map icons, etc.
+  * Data/
+    * XML files used by the assistant
+  * Profiles/
+    * Has your character profile settings, formatted like `Profiles/{account name}/{shard name}/{character name}/`
+  * assistant.xml
+    * Assistant settings
 
 ## Importing Character Profiles
 
