@@ -23,4 +23,11 @@ The structure of the .zip file will look like this:
 
 ## Importing Character Profiles
 
-TBD
+1. To import a character profile, click "Edit" next to the shard you wish to export for
+2. In the bottom left corner, click "Import Character Profiles"
+3. You will then be prompted to select your .zip to load. Select a .zip file you created previously by exporting.
+4. The import button will say "Successfully imported!" after selecting a zip file
+
+Note that it is expected that the zip file was exported for the same shard that you are importing for. If you are trying to move character profiles from one shard to another, then you will at a minimum need to rename the profiles path inside of the zip file `Profiles/{account name}/{shard name}/{character name}/` to reflect for the new shard name, e.g. `Profiles/mandlar/Memento/Mandlar/` to `Profiles/mandlar/UOAlive/Mandlar/`
+
+Or you could use this method to copy one profile of one character to another on the same shard, e.g. `Profiles/mandlar/Memento/Mandlar/` to `Profiles/mandlar/Memento/Tanis IV/`
