@@ -1,33 +1,74 @@
-When you are re-installing MobileUO or moving to a new device, you can export your characters' profiles into a .zip file and re-import them again later with the same .zip file. You can only export your character profiles one shard at a time, so be sure to back up each one individually that you want to keep.
+# Backing Up and Restoring Character Profiles
 
-Exporting character profiles lets you backup and restore your UI, including macros and in-game settings.
+MobileUO allows you to export your character profiles to a `.zip` file and import them later. This is useful when reinstalling MobileUO, switching to a new device, or simply backing up your settings.
+
+Character profile backups preserve your UI configuration, macros, and other in-game settings.
+
+**Important:** Character profiles are exported one shard at a time. If you play on multiple shards, you must export each shard separately.
 
 ## Exporting Character Profiles
 
-1. To export a character profile, click "Edit" next to the shard you wish to export for
-2. In the bottom left corner, click "Export Character Profiles"
-3. You will then be prompted where to save your .zip file that has all character profiles for this shard. By default, the file will be named with the current date and time and shard name (e.g. "2026-11-04-16-55-19-Memento.zip"), but feel free to name the .zip file anything you wish. Click save to save the .zip file on to your device.
-4. Your character profiles are now saved in the zip! Save this zip file for later when you need to restore your character profiles.
+1. Click **Edit** next to the shard whose character profiles you want to export.
+2. In the bottom-left corner, click **Export Character Profiles**.
+3. Choose where to save your `.zip` file. By default, the filename includes the current date, time, and shard name (e.g., `2026-11-04-16-55-19-Memento.zip`). You can rename the file if desired.
+4. Click **Save** to export the character profiles to your device.
 
-The structure of the .zip file will look like this:
+Your character profiles are now backed up! Keep the `.zip` file somewhere safe so you can restore your profiles later.
 
-* .zip Root
-  * Client/
-    * This folder has user markers, journal logs, map icons, etc.
-  * Data/
-    * XML files used by the assistant
-  * Profiles/
-    * Has your character profile settings, formatted like `Profiles/{account name}/{shard name}/{character name}/`
-  * assistant.xml
-    * Assistant settings
+### ZIP File Structure
+
+The exported `.zip` file contains the following folders and files:
+
+- `Client/` - User markers, journal logs, map icons, and other client data.
+- `Data/` - XML files used by the assistant.
+- `Profiles/` - Character-specific settings, organized by account, shard and character.
+- `assistant.xml` - Assistant configuration and settings.
+
+Character profiles are stored using the following directory structure:
+
+`Profiles/{account name}/{shard name}/{character name}/`
+
+For example:
+
+`Profiles/mandlar/Memento/Tanis IV/`
 
 ## Importing Character Profiles
 
-1. To import a character profile, click "Edit" next to the shard you wish to export for
-2. In the bottom left corner, click "Import Character Profiles"
-3. You will then be prompted to select your .zip to load. Select a .zip file you created previously by exporting.
-4. The import button will say "Successfully imported!" after selecting a zip file
+**Warning:** Importing character profiles will overwrite existing files. If you want to preserve your current settings, export your existing character profiles before importing another backup.
 
-**Note:** it is expected that the zip file was exported for the same shard that you are importing for. If you are trying to move character profiles from one shard to another, then you will at a minimum need to rename the profiles path inside of the zip file `Profiles/{account name}/{shard name}/{character name}/` to reflect for the new shard name, e.g. `Profiles/mandlar/Memento/Mandlar/` to `Profiles/mandlar/UOAlive/Mandlar/`
+1. Click **Edit** next to the shard whose character profiles you want to import.
+2. In the bottom-left corner, click **Import Character Profiles**.
+3. Select a previously exported `.zip` file from your device.
+4. Once the import is complete, the button will display **Successfully imported!**
 
-Or you could use this method to copy one profile of one character to another on the same shard, e.g. `Profiles/mandlar/Memento/Mandlar/` to `Profiles/mandlar/Memento/Tanis IV/`
+Your character profiles have now been restored.
+
+**Important:** The imported `.zip` file should belong to the same shard you are importing into. See the advanced instructions below if you want to transfer profiles between different shards or characters.
+
+## Advanced: Moving or Copying Character Profiles
+
+Although MobileUO exports and imports profiles on a per-shard basis, you can manually modify the contents of an exported `.zip` file to transfer profiles between shards or copy settings between characters.
+
+### Moving a Profile to Another Shard
+
+To move a character profile from one shard to another, you must update the shard name in the profile's directory path inside the `.zip` file.
+
+For example, to move the character **Mandlar** from **Memento** to **UOAlive**, change:
+
+- **Original:** `Profiles/mandlar/Memento/Mandlar/`
+- **New:** `Profiles/mandlar/UOAlive/Mandlar/`
+
+You can then import the modified `.zip` file into the destination shard.
+
+### Copying a Profile to Another Character
+
+You can also copy a character's settings to another character on the same shard.
+
+For example, to copy the settings from **Mandlar** to **Tanis IV**, change:
+
+- **Original:** `Profiles/mandlar/Memento/Mandlar/`
+- **New:** `Profiles/mandlar/Memento/Tanis IV/`
+
+This allows you to reuse an existing character's UI layout, macros, and other settings without configuring everything again.
+
+**Tip:** Keep a copy of your original `.zip` file before manually modifying its contents.
