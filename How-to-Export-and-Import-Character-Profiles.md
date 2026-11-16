@@ -10,11 +10,15 @@ Character profile backups preserve your UI configuration, macros, and other in-g
 
 1. Click **Edit** next to the shard whose character profiles you want to export.
 
-   <img width="798" height="366" alt="image" src="https://github.com/user-attachments/assets/d21ba939-439a-4153-9a71-f929a42a6b76" />
+   <a href="https://github.com/user-attachments/assets/d21ba939-439a-4153-9a71-f929a42a6b76">
+     <img width="798" height="366" alt="image" src="https://github.com/user-attachments/assets/d21ba939-439a-4153-9a71-f929a42a6b76" />
+   </a>
 
 2. In the bottom-left corner, click **Export Character Profiles**.
 
-   <img width="798" height="366" alt="image" src="https://github.com/user-attachments/assets/4959bebe-9b4f-4a6c-a508-512b24f12718" />
+   <a href="https://github.com/user-attachments/assets/4959bebe-9b4f-4a6c-a508-512b24f12718">
+     <img width="798" height="366" alt="image" src="https://github.com/user-attachments/assets/4959bebe-9b4f-4a6c-a508-512b24f12718" />
+   </a>
 
 3. Choose where to save your `.zip` file. By default, the filename includes the current date, time, and shard name (e.g., `2026-11-04-16-55-19-Memento.zip`). You can rename the file if desired.
 4. Click **Save** to export the character profiles to your device.
@@ -44,11 +48,15 @@ For example:
 
 1. Click **Edit** next to the shard whose character profiles you want to import.
 
-   <img width="798" height="366" alt="image" src="https://github.com/user-attachments/assets/d21ba939-439a-4153-9a71-f929a42a6b76" />
+   <a href="https://github.com/user-attachments/assets/d21ba939-439a-4153-9a71-f929a42a6b76">
+     <img width="798" height="366" alt="image" src="https://github.com/user-attachments/assets/d21ba939-439a-4153-9a71-f929a42a6b76" />
+   </a>
 
 2. In the bottom-left corner, click **Import Character Profiles**.
 
-   <img width="798" height="366" alt="image" src="https://github.com/user-attachments/assets/3c2b01e4-7343-4c43-96a7-433e6190263d" />
+   <a href="https://github.com/user-attachments/assets/3c2b01e4-7343-4c43-96a7-433e6190263d">
+     <img width="798" height="366" alt="image" src="https://github.com/user-attachments/assets/3c2b01e4-7343-4c43-96a7-433e6190263d" />
+   </a>
 
 3. Select a previously exported `.zip` file from your device.
 4. Once the import is complete, the button will display **Successfully imported!**
